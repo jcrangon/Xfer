@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur de pages - TP 2</title><link rel="stylesheet" href="styles.css"></head>
+<body><main><h1>Générateur de pages contrôlé</h1>
+<label for="prompt">Décrivez votre page</label><textarea id="prompt" rows="3">Un musée des inventions imaginaires</textarea>
+<div><button id="reel">Interroger Ollama</button> <button id="simuler">Simuler un LLM</button></div>
+<label for="json">Réponse JSON du modèle (ou du simulateur)</label><textarea id="json" rows="13"></textarea>
+<div><button id="utiliser">Valider et afficher le JSON</button></div>
+<p role="alert" id="erreur"></p><article id="sortie" aria-live="polite"></article></main>
+<script type="module" src="app.mjs"></script></body></html>
