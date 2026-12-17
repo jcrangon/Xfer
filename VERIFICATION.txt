@@ -1,0 +1,58 @@
+Contrôle effectué dans environnement Linux/Python.
+Docker/Ollama/Qdrant réels, Windows et navigateur non validés.
+Les essais HTTP sont en simulation.
+
+Syntaxe de tous les .py : OK
+Étape copiée : 17_corpus
+Étape copiée : 21_depart
+Étape copiée : 22_chunks
+Étape copiée : 23_index
+Étape copiée : 24_recherche
+Étape copiée : 25_diagnostic
+Étape copiée : 26_rag
+Étape copiée : 27_interface
+Étape copiée : 28_absence
+Étape copiée : 29_tests
+Étape copiée : 30_echecs
+État atelier identique à final : OK
+OK : verifier.py
+OK : texte.py
+OK : indexer.py --simulation
+OK : chercher.py --simulation
+OK : diagnostic.py --simulation
+OK : poser.py --simulation Combien dure l'accueil ?
+OK : absence.py
+OK : -m unittest discover -s tests -v
+test_absence_sans_generation (test_rag.Tests.test_absence_sans_generation) ... ok
+test_citation (test_rag.Tests.test_citation) ... ok
+test_citation_inventee (test_rag.Tests.test_citation_inventee) ... ok
+test_classement (test_rag.Tests.test_classement) ... ok
+test_cosinus (test_rag.Tests.test_cosinus) ... ok
+test_decoupage (test_rag.Tests.test_decoupage) ... ok
+test_dimension (test_rag.Tests.test_dimension) ... ok
+test_index (test_rag.Tests.test_index) ... ok
+test_json_invalide (test_rag.Tests.test_json_invalide) ... ok
+test_question_longue (test_rag.Tests.test_question_longue) ... ok
+test_question_vide (test_rag.Tests.test_question_vide) ... ok
+test_taille (test_rag.Tests.test_taille) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+HTTP health {'mode': 'simulation', 'fragments': 6}
+200 simulation Trois jours ouvrés. ['accueil.txt#1']
+200 simulation Je ne trouve pas la réponse dans les documents. []
+400 Question invalide
+400 Question invalide
+
+HTTP page HTML : 200
+Chromium : NON VALIDÉ Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:3000/
+Call log:
+  - navigating to "http://127.0.0.1:3000/", waiting until "load"
+
+Restauration corpus : OK
+
+Audit PDF : 34 projections sur 34 ; aucune alerte textuelle de renvoi.
+Mise en page : planches de toutes les pages et échantillons en taille de lecture.
