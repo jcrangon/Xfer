@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titre": "Un laboratoire imaginaire ouvre ses portes aux élèves",
+    "resume": "Dans cet exemple fictif, une équipe présente des expériences scientifiques aux enfants.",
+    "datePublication": "2026-10-20",
+    "categorie": "science",
+    "source": "Journal scientifique fictif",
+    "url": "https://example.invalid/science"
+  },
+  {
+    "id": 2,
+    "titre": "Des bénévoles imaginaires réparent des vélos",
+    "resume": "Dans ce scénario fictif, des bénévoles remettent des vélos en état pour une école.",
+    "datePublication": "2026-10-21",
+    "categorie": "solidarite",
+    "source": "Bulletin solidaire fictif",
+    "url": "https://example.invalid/solidarite"
+  }
+]

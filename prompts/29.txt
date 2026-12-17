@@ -1,1 +1,0 @@
-Relis notre projet Bonnes Nouvelles : HTML, CSS, JavaScript, JSON, onze tests Node. Propose deux façons de continuer le travail : assistant dans VS Code ou constructeur web. Pour chacune, indique ce que nous devons vérifier avant de l’utiliser : récupération des fichiers, données envoyées, coût et possibilité de lancer les tests. Ne prétends pas avoir essayé un service.

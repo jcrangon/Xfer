@@ -1,1 +1,0 @@
-Nous allons construire Bonnes Nouvelles dans atelier. Ne modifie pas encore de fichier. Explique en cinq étapes comment obtenir un site simple avec HTML, CSS, JavaScript et JSON, sans framework ni compte utilisateur. Chaque étape doit pouvoir être essayée avant la suivante.

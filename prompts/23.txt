@@ -1,1 +1,0 @@
-Relis ce principe : titres et résumés affichés avec textContent, lien contrôlé par validerActualite, aucune clé API dans public. Explique en mots simples les risques si nous remplaçons textContent par innerHTML. Ne modifie pas les fichiers.
