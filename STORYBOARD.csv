@@ -1,0 +1,33 @@
+﻿slide;debut;fin;titre;page PDF
+1;09:00;09:07;Réactiver le J1 : ce qui est prouvé et ce qui reste à construire;2
+2;09:07;09:15;Deux écarts de spécification à corriger avant le code;3
+3;09:15;09:27;Un projet par prompts : l’idéation ne vaut pas une décision;4
+4;09:27;09:39;Prompts de conception : composants, données et frontières;5
+5;09:39;09:50;Prompt de code et de test : produire des preuves, pas des promesses;6
+6;09:50;10:00;Corriger par diff minimal et contrôler les régressions;7
+7;10:00;10:10;Architecture HTTP : navigateur, backend et service distant;9
+8;10:10;10:20;Du réseau à la donnée fiable : fetch, JSON et validation;11
+9;10:20;10:30;Clés API, variables d’environnement, quotas et coûts;12
+10;10:45;10:58;Panorama des services IA : modèles, éditeurs et générateurs;14
+11;10:58;11:12;Arbitrer un outil : données, coût, code et reproductibilité;15
+12;11:12;11:25;Choisir un workflow SaaS + repli VS Code;16
+13;11:25;11:37;TP 4 : cahier de mission du MVP Bonnes Nouvelles;17
+14;11:37;11:55;TP 4 : générer le squelette HTML, sans dépendances cachées;18
+15;11:55;12:15;TP 4 : CSS responsive et accessibilité élémentaire;20
+16;12:15;12:30;TP 4 : préparer les cartes et le filtre sans données réelles;23
+17;13:30;13:42;TP 4 : créer le jeu de données datées et explicitement fictives;25
+18;13:42;13:58;TP 4 : valider le lot JSON avant toute insertion dans le DOM;28
+19;13:58;14:15;TP 4 : afficher les cartes, filtrer et traiter l’état vide;31
+20;14:15;14:30;TP 4 : états réseau et démonstration d’une API locale;36
+21;14:30;14:44;TP 4 : traduire AC-01 à AC-05 en tests Node;39
+22;14:44;15:02;TP 4 : déboguer les dates et les données invalides;42
+23;15:02;15:16;TP 4 : XSS, URL non fiables, secrets et revue de sécurité;47
+24;15:16;15:30;TP 4 : revue de code et grille de recette complète;48
+25;15:45;15:58;Déployer un site statique : vérifier ce qui sera public;50
+26;15:58;16:15;Git : préparer un dépôt contrôlé et traçable;53
+27;16:15;16:35;GitHub Pages : publier puis vérifier l’URL de production;55
+28;16:35;16:45;Recette après publication : URL, mobile et erreurs;56
+29;16:45;16:57;Assistant cloud ou assistant IDE : comparer les workflows réels;57
+30;16:57;17:10;Décider en équipe : coûts, droits, confidentialité et maintenance;58
+31;17:10;17:20;Démonstrations finales : montrer les preuves, pas le discours;59
+32;17:20;17:30;Bilan J2 et passerelle vers le LLM local du J3;60

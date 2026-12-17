@@ -1,0 +1,14 @@
+{
+  "mode": "demo",
+  "items": [
+    {
+      "id": "demo-001",
+      "titre": "<b>Texte non interprété</b>",
+      "resume": "Dans cet exemple fictif, des bénévoles remettent en état des vélos destinés à un atelier scolaire.",
+      "source": "Bulletin pédagogique fictif",
+      "url": "./sources.html#demo-001",
+      "datePublication": "2026-10-20",
+      "categorie": "solidarite"
+    }
+  ]
+}

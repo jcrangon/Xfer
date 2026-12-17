@@ -1,0 +1,1 @@
+Complète uniquement tests/domain.test.mjs sans modifier domain.mjs. Conserve les deux tests existants. Ajoute des essais pour la liste vide, URL vide, mode demo, URL javascript:, 31 février, catégorie inconnue, identifiant dupliqué, items null et titre conservé comme texte. Utilise node:test et assert/strict. Ne prétends pas vérifier le navigateur. Donne le code complet.

@@ -1,0 +1,32 @@
+{
+  "mode": "demo",
+  "items": [
+    {
+      "id": "demo-001",
+      "titre": "Un atelier imaginaire répare des vélos pour une école",
+      "resume": "Dans cet exemple fictif, des bénévoles remettent en état des vélos destinés à un atelier scolaire.",
+      "source": "Bulletin pédagogique fictif",
+      "url": "./sources.html#demo-001",
+      "datePublication": "2026-10-20",
+      "categorie": "solidarite"
+    },
+    {
+      "id": "demo-002",
+      "titre": "Une maquette inventée illustre une avancée en recyclage",
+      "resume": "Une équipe fictive expose une méthode de tri pour une démonstration technique.",
+      "source": "Bulletin pédagogique fictif",
+      "url": "./sources.html#demo-002",
+      "datePublication": "2026-10-21",
+      "categorie": "environnement"
+    },
+    {
+      "id": "demo-003",
+      "titre": "Un laboratoire fictif ouvre une exposition scientifique",
+      "resume": "Dans ce scénario de cours, une exposition permet de découvrir des prototypes inventés.",
+      "source": "Bulletin pédagogique fictif",
+      "url": "./sources.html#demo-003",
+      "datePublication": "2026-10-22",
+      "categorie": "science"
+    }
+  ]
+}

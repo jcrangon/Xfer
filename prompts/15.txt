@@ -1,0 +1,1 @@
+Écris uniquement styles.css pour notre page. Garde les classes conteneur, entete, bandeau, outils, grille, carte, categorie, meta, vide et les id existants. Utilise une largeur maximale, une grille CSS adaptée au mobile, un contraste lisible et un contour visible au clavier. Pas de framework.

@@ -1,0 +1,1 @@
+Dans domain.mjs, le test Bloque date impossible échoue pour 2026-02-31. JavaScript produit 2026-03-03. Corrige seulement le contrôle de date en comparant la date normalisée avec la chaîne reçue. Conserve les autres fonctions et les messages. Ne change pas le test pour le faire passer.

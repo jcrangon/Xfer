@@ -1,0 +1,1 @@
+Génère uniquement index.html pour Bonnes Nouvelles. Prépare le titre, le bandeau fictif, le sélecteur categorie avec les quatre valeurs toutes, science, solidarite, environnement, un paragraphe statut, un paragraphe erreur et une section nouvelles. Charge ./styles.css et ./app.mjs avec type module. Pas de bibliothèque. Ne crée aucune carte pour l’instant.

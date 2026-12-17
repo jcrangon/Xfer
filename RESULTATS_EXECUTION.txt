@@ -1,0 +1,413 @@
+05
+1
+2
+0
+
+06a
+Acceptée : true
+
+06b
+Acceptée : false
+
+08
+Reçu : {"items": []}
+Liste valide : 0 élément(s)
+Reçu : {"items": null}
+Erreur : items doit être une liste
+Reçu : pas du JSON
+Erreur : texte JSON illisible
+
+16
+Science : [ { categorie: 'science' } ]
+Toutes : [ { categorie: 'science' }, { categorie: 'solidarite' } ]
+Environnement : []
+Original : 2
+
+17
+Mode : demo
+Nombre de nouvelles : 3
+demo-001 | solidarite
+demo-002 | environnement
+demo-003 | science
+
+18
+Lot accepté : 3
+Fiche refusée : Actualité : champ url invalide
+
+22date
+Saisie : 2026-02-31
+Date produite : 2026-03-03
+Date identique : false
+
+09a
+Clé présente : False
+Aucun appel à un fournisseur.
+
+09b
+Clé présente : True
+Aucun appel à un fournisseur.
+
+21
+TAP version 13
+# Subtest: trois cartes alimentables depuis le jeu valide
+ok 1 - trois cartes alimentables depuis le jeu valide
+  ---
+  duration_ms: 3.112673
+  type: 'test'
+  ...
+# Subtest: filtre solidarité
+ok 2 - filtre solidarité
+  ---
+  duration_ms: 1.06948
+  type: 'test'
+  ...
+# Subtest: lot vide autorisé et filtre vide
+ok 3 - lot vide autorisé et filtre vide
+  ---
+  duration_ms: 0.248978
+  type: 'test'
+  ...
+# Subtest: refuse une URL absente
+ok 4 - refuse une URL absente
+  ---
+  duration_ms: 1.098287
+  type: 'test'
+  ...
+# Subtest: mode demo conservé
+ok 5 - mode demo conservé
+  ---
+  duration_ms: 0.388818
+  type: 'test'
+  ...
+# Subtest: Bloque URL javascript:
+ok 6 - Bloque URL javascript:
+  ---
+  duration_ms: 0.838419
+  type: 'test'
+  ...
+# Subtest: Bloque date impossible
+ok 7 - Bloque date impossible
+  ---
+  duration_ms: 0.34094
+  type: 'test'
+  ...
+# Subtest: Refuse catégorie inconnue
+ok 8 - Refuse catégorie inconnue
+  ---
+  duration_ms: 0.179291
+  type: 'test'
+  ...
+# Subtest: Refuse ID dupliqué
+ok 9 - Refuse ID dupliqué
+  ---
+  duration_ms: 0.710789
+  type: 'test'
+  ...
+# Subtest: Refuse lot malformé
+ok 10 - Refuse lot malformé
+  ---
+  duration_ms: 0.719082
+  type: 'test'
+  ...
+# Subtest: Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+ok 11 - Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+  ---
+  duration_ms: 0.224747
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 106.373718
+
+22bug
+TAP version 13
+# Subtest: trois cartes alimentables depuis le jeu valide
+ok 1 - trois cartes alimentables depuis le jeu valide
+  ---
+  duration_ms: 3.197466
+  type: 'test'
+  ...
+# Subtest: filtre solidarité
+ok 2 - filtre solidarité
+  ---
+  duration_ms: 1.137994
+  type: 'test'
+  ...
+# Subtest: lot vide autorisé et filtre vide
+ok 3 - lot vide autorisé et filtre vide
+  ---
+  duration_ms: 0.188501
+  type: 'test'
+  ...
+# Subtest: refuse une URL absente
+ok 4 - refuse une URL absente
+  ---
+  duration_ms: 0.607888
+  type: 'test'
+  ...
+# Subtest: mode demo conservé
+ok 5 - mode demo conservé
+  ---
+  duration_ms: 0.611778
+  type: 'test'
+  ...
+# Subtest: Bloque URL javascript:
+ok 6 - Bloque URL javascript:
+  ---
+  duration_ms: 0.231085
+  type: 'test'
+  ...
+# Subtest: Bloque date impossible
+not ok 7 - Bloque date impossible
+  ---
+  duration_ms: 0.819493
+  type: 'test'
+  location: '/tmp/j2new/J2_IA_V7/22_bug_date/tests/domain.test.mjs:33:1'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/j2new/J2_IA_V7/22_bug_date/tests/domain.test.mjs:34:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Refuse catégorie inconnue
+ok 8 - Refuse catégorie inconnue
+  ---
+  duration_ms: 0.257291
+  type: 'test'
+  ...
+# Subtest: Refuse ID dupliqué
+ok 9 - Refuse ID dupliqué
+  ---
+  duration_ms: 0.415707
+  type: 'test'
+  ...
+# Subtest: Refuse lot malformé
+ok 10 - Refuse lot malformé
+  ---
+  duration_ms: 0.418803
+  type: 'test'
+  ...
+# Subtest: Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+ok 11 - Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+  ---
+  duration_ms: 0.266397
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 10
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.117105
+
+24
+TAP version 13
+# Subtest: trois cartes alimentables depuis le jeu valide
+ok 1 - trois cartes alimentables depuis le jeu valide
+  ---
+  duration_ms: 2.929529
+  type: 'test'
+  ...
+# Subtest: filtre solidarité
+ok 2 - filtre solidarité
+  ---
+  duration_ms: 0.860273
+  type: 'test'
+  ...
+# Subtest: lot vide autorisé et filtre vide
+ok 3 - lot vide autorisé et filtre vide
+  ---
+  duration_ms: 0.244892
+  type: 'test'
+  ...
+# Subtest: refuse une URL absente
+ok 4 - refuse une URL absente
+  ---
+  duration_ms: 0.567745
+  type: 'test'
+  ...
+# Subtest: mode demo conservé
+ok 5 - mode demo conservé
+  ---
+  duration_ms: 0.596266
+  type: 'test'
+  ...
+# Subtest: Bloque URL javascript:
+ok 6 - Bloque URL javascript:
+  ---
+  duration_ms: 0.170955
+  type: 'test'
+  ...
+# Subtest: Bloque date impossible
+ok 7 - Bloque date impossible
+  ---
+  duration_ms: 0.188185
+  type: 'test'
+  ...
+# Subtest: Refuse catégorie inconnue
+ok 8 - Refuse catégorie inconnue
+  ---
+  duration_ms: 0.108664
+  type: 'test'
+  ...
+# Subtest: Refuse ID dupliqué
+ok 9 - Refuse ID dupliqué
+  ---
+  duration_ms: 0.340134
+  type: 'test'
+  ...
+# Subtest: Refuse lot malformé
+ok 10 - Refuse lot malformé
+  ---
+  duration_ms: 0.444629
+  type: 'test'
+  ...
+# Subtest: Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+ok 11 - Conserve le texte brut du titre (rendu à vérifier dans le navigateur)
+  ---
+  duration_ms: 0.242836
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 100.163002
+
+07
+200 http://127.0.0.1:3030/api/nouvelles
+{"mode":"demo","items":[]}
+404 http://127.0.0.1:3030/api/inconnue
+
+20
+HTTP : 200
+Mode : demo
+Nombre de nouvelles : 3
+
+20http
+200 http://127.0.0.1:8081/data/vide.json
+{
+  "mode": "demo",
+  "items": []
+}
+
+404 http://127.0.0.1:8081/data/absent.json
+
+26init
+Initialized empty Git repository in /tmp/j2new/pubcheck/.git/
+
+26a
+
+
+26b
+
+
+26add
+
+
+26commit
+[main (root-commit) 8d25924] Première version Bonnes Nouvelles
+ 11 files changed, 329 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .nojekyll
+ create mode 100644 app.mjs
+ create mode 100644 data/demo.json
+ create mode 100644 data/injection.json
+ create mode 100644 data/invalide.json
+ create mode 100644 data/vide.json
+ create mode 100644 domain.mjs
+ create mode 100644 index.html
+ create mode 100644 sources.html
+ create mode 100644 styles.css
+
+26status
+
+
+06diff
+diff --git a/06_diff/avant.mjs b/06_diff/apres.mjs
+index 0b8cd85..68f9110 100644
+--- a/06_diff/avant.mjs
++++ b/06_diff/apres.mjs
+@@ -1,2 +1,4 @@
+-const date = new Date('2026-02-31T00:00:00Z');
+-console.log('Acceptée :', !Number.isNaN(date.valueOf()));
++const saisie = '2026-02-31';
++const date = new Date(`${saisie}T00:00:00Z`);
++console.log('Acceptée :', !Number.isNaN(date.valueOf())
++  && date.toISOString().slice(0, 10) === saisie);
+
+21start
+TAP version 13
+# Subtest: trois cartes alimentables depuis le jeu valide
+ok 1 - trois cartes alimentables depuis le jeu valide
+  ---
+  duration_ms: 5.594715
+  type: 'test'
+  ...
+# Subtest: filtre solidarité
+ok 2 - filtre solidarité
+  ---
+  duration_ms: 2.389767
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 165.164983
+
+26staged
+A  .gitignore
+A  .nojekyll
+A  app.mjs
+A  data/demo.json
+A  domain.mjs
+A  index.html
+A  sources.html
+A  styles.css
+
+26commitfinal
+[main (root-commit) 0783b03] Premiere version Bonnes Nouvelles
+ 8 files changed, 292 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .nojekyll
+ create mode 100644 app.mjs
+ create mode 100644 data/demo.json
+ create mode 100644 domain.mjs
+ create mode 100644 index.html
+ create mode 100644 sources.html
+ create mode 100644 styles.css
+
+26statusfinal
+(aucune modification en attente)
+
+25http
+HTTP 200 : index.html, styles.css, app.mjs, domain.mjs, data/demo.json, sources.html
+
+Navigateur : Playwright Chromium, tentative bloquée par net::ERR_BLOCKED_BY_ADMINISTRATOR. Aucun contrôle DOM réel annoncé.
